@@ -1,4 +1,4 @@
-iOS Apps developement
+iOS Apps development
 =====================
 
 
